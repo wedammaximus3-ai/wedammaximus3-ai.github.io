@@ -12,9 +12,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <title>Maximus Wedam — The Defyer | Technology, AI & Robotics</title>
+  <title>Maximus Wedam — Technology, AI & Robotics</title>
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Maximus Wedam — The Defyer">
+  <meta property="og:title" content="Maximus Wedam — Technology, AI & Robotics">
   <meta property="og:description" content="A young technologist exploring AI, AGI, robotics and the future of intelligent systems.">
   <meta property="og:url" content="https://wedammaximus3-ai.github.io/">
   <script type="application/ld+json">
@@ -22,7 +22,7 @@
     "@context":"https://schema.org",
     "@type":"Person",
     "name":"Maximus Wedam",
-    "alternateName":"The Defyer",
+    
     "url":"https://wedammaximus3-ai.github.io/",
     "email":"mailto:wedammaximus3@gmail.com",
     "sameAs":["https://github.com/wedammaximus3-ai"],
@@ -38,7 +38,7 @@
     <a class="brand" href="#home" aria-label="Maximus Wedam home"><span class="brand-symbol">D<span>✳</span></span><span class="brand-name">MAXIMUS <b>WEDAM</b></span></a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="nav" id="navigation">
-      <a href="#about">The human</a><a href="#frontier">The frontier</a><a href="#work">Experiments</a><a href="#notes">Perspective</a><a class="nav-cta" href="#contact">Connect <span>↗</span></a>
+      <a href="#about">About</a><a href="#frontier">Interests</a><a href="#work">Projects</a><a href="#research">Research</a><a class="nav-cta" href="#contact">Connect <span>↗</span></a>
     </nav>
   </header>
 
@@ -52,6 +52,7 @@
           <p class="hero-intro">I'm <strong>Maximus Wedam</strong> — a young technologist, aspiring founder and relentless learner drawn to the edges of what's possible in technology.</p>
           <p class="hero-sub">AI. AGI. Robotics. Autonomous systems. And the questions we haven't learned to ask yet.</p>
           <div class="hero-buttons"><a class="button button-solid" href="#frontier">Explore my interests <span>↘</span></a><a class="button button-quiet" href="#about">Get to know me <span>↗</span></a></div>
+          <div class="hero-live"><span class="live-pulse"></span><span>ON THE LEARNING CURVE</span><span class="live-divider">/</span><span id="local-clock">GHANA · GMT</span></div>
         </div>
         <div class="hero-visual" aria-label="Abstract orbital illustration representing exploration and intelligent systems">
           <div class="visual-top"><span>FIELD NOTES / 001</span><span>0° 00' N — GH</span></div>
@@ -92,12 +93,39 @@
       <p class="disclaimer">Project descriptions reflect their current exploratory status. This is a record of learning and building, not a list of commercially launched products.</p>
     </section>
 
-    <section class="manifesto section" id="notes"><div class="wrap manifesto-inner"><div class="section-label"><span>05</span> A PERSONAL OPERATING PHILOSOPHY</div><div class="manifesto-copy"><span class="quote-mark">“</span><h2>Don't accept the<br>limits of <em>the obvious.</em></h2><p>Stay curious enough to question. Stay disciplined enough to understand. Stay bold enough to attempt what seems difficult.</p><div class="motto"><span>UMBRAE ME NON FRANGUNT</span><small>THE SHADOWS DO NOT BREAK ME.</small></div></div><div class="manifesto-stamp">DEFY<br><b>✳</b><br>THE<br>EXPECTED</div></div></section>
 
-    <section class="section wrap contact" id="contact"><div class="section-label"><span>06</span> OPEN CHANNEL / MAKE CONTACT</div><div class="contact-layout"><div><p class="overline">GOOD IDEAS START WITH GOOD CONVERSATIONS.</p><h2>Let's see<br>what's <em>possible.</em></h2></div><div class="contact-copy"><p>I'm open to thoughtful conversations, learning opportunities, collaboration and connections with people building or researching interesting things in technology.</p><a class="email-link" href="mailto:wedammaximus3@gmail.com">wedammaximus3@gmail.com <span>↗</span></a><div class="social-links"><a href="https://github.com/wedammaximus3-ai" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="mailto:wedammaximus3@gmail.com">EMAIL ↗</a></div></div></div></section>
+    <section class="section wrap research" id="research">
+      <div class="section-label"><span>05</span> THE RESEARCH DESK / QUESTIONS IN PROGRESS</div>
+      <div class="research-heading"><div><p class="overline">A WORKING NOTEBOOK, NOT A CLAIM OF EXPERTISE.</p><h2>Follow the<br><em>questions.</em></h2></div><p>This space will grow as I read, investigate, test ideas and form better questions. Published articles will appear here when they're ready.</p></div>
+      <div class="research-tools"><label class="research-search"><span>⌕</span><input id="research-search" type="search" placeholder="Find a topic or question…" aria-label="Search research topics"></label><div class="research-filters" role="group" aria-label="Filter research topics"><button class="filter-chip active" data-filter="all">All</button><button class="filter-chip" data-filter="agi">AGI</button><button class="filter-chip" data-filter="robotics">Robotics</button><button class="filter-chip" data-filter="autonomy">Autonomy</button><button class="filter-chip" data-filter="life">Artificial life</button></div></div>
+      <div class="research-grid" id="research-grid">
+        <article class="research-card" data-tags="agi" data-search="agi intelligence reasoning generalisation what would general intelligence require"><div class="research-card-top"><span>OPEN QUESTION / 001</span><span class="note-status">EXPLORATION</span></div><span class="research-icon">◎</span><h3>What would it take to build general intelligence?</h3><p>Reasoning, learning, memory, transfer and the ability to adapt beyond a narrow task.</p><div class="research-card-foot"><span>AGI · INTELLIGENCE</span><span>↗</span></div></article>
+        <article class="research-card" data-tags="robotics autonomy" data-search="robotics autonomous systems perception planning action real world environments"><div class="research-card-top"><span>OPEN QUESTION / 002</span><span class="note-status">EXPLORATION</span></div><span class="research-icon">⌘</span><h3>How do robots turn perception into action?</h3><p>Connecting sensing, world models, planning and control in changing physical environments.</p><div class="research-card-foot"><span>ROBOTICS · AUTONOMY</span><span>↗</span></div></article>
+        <article class="research-card" data-tags="life agi" data-search="artificial life emergence evolution digital organisms intelligence"><div class="research-card-top"><span>OPEN QUESTION / 003</span><span class="note-status">EXPLORATION</span></div><span class="research-icon">✳</span><h3>Can life-like behaviour emerge from simple rules?</h3><p>Digital organisms, self-organisation, evolution and the boundary between simulation and life.</p><div class="research-card-foot"><span>ARTIFICIAL LIFE · EMERGENCE</span><span>↗</span></div></article>
+      </div>
+      <p class="research-empty" id="research-empty" hidden>No matching topics yet. Try another search or category.</p>
+      <div class="research-note"><span class="note-dot"></span> These are current research directions and questions, not published findings. Articles will be added with sources and clear attribution.</div>
+    </section>
+
+    <section class="exploration section" id="exploration"><div class="wrap">
+      <div class="section-label"><span>06</span> CONNECTIONS / AN INTERACTIVE IDEA MAP</div>
+      <div class="exploration-heading"><h2>Ideas are<br><em>connected.</em></h2><p>Select a node to explore how these fields relate. This map is a learning aid, not a scientific taxonomy.</p></div>
+      <div class="idea-map-shell"><div class="idea-map" role="group" aria-label="Interactive map of technology interests">
+        <svg class="map-lines" viewBox="0 0 700 390" aria-hidden="true"><path d="M350 190 L160 85 M350 190 L540 85 M350 190 L160 300 M350 190 L540 300 M160 85 L540 85 M160 300 L540 300"/><circle cx="350" cy="190" r="105"/></svg>
+        <button class="idea-node node-core selected" data-node="intelligence"><span>CORE</span><b>INTELLIGENCE</b></button>
+        <button class="idea-node node-agi" data-node="agi"><span>01</span><b>AGI</b></button>
+        <button class="idea-node node-robotics" data-node="robotics"><span>02</span><b>ROBOTICS</b></button>
+        <button class="idea-node node-autonomy" data-node="autonomy"><span>03</span><b>AUTONOMY</b></button>
+        <button class="idea-node node-life" data-node="life"><span>04</span><b>ARTIFICIAL LIFE</b></button>
+      </div><aside class="idea-detail" aria-live="polite"><span class="detail-kicker" id="detail-kicker">CENTRAL THEME</span><h3 id="detail-title">Intelligence</h3><p id="detail-copy">A broad question connecting the ability to learn, reason, adapt and act. The other topics approach intelligence from different directions.</p><span class="detail-hint">SELECT ANOTHER NODE TO EXPLORE <b>↗</b></span></aside></div>
+    </div></section>
+
+    <section class="manifesto section" id="notes"><div class="wrap manifesto-inner"><div class="section-label"><span>07</span> A PERSONAL OPERATING PHILOSOPHY</div><div class="manifesto-copy"><span class="quote-mark">“</span><h2>Don't accept the<br>limits of <em>the obvious.</em></h2><p>Stay curious enough to question. Stay disciplined enough to understand. Stay bold enough to attempt what seems difficult.</p><div class="motto"><span>UMBRAE ME NON FRANGUNT</span><small>THE SHADOWS DO NOT BREAK ME.</small></div></div><div class="manifesto-stamp">DEFY<br><b>✳</b><br>THE<br>EXPECTED</div></div></section>
+
+    <section class="section wrap contact" id="contact"><div class="section-label"><span>08</span> OPEN CHANNEL / MAKE CONTACT</div><div class="contact-layout"><div><p class="overline">GOOD IDEAS START WITH GOOD CONVERSATIONS.</p><h2>Let's see<br>what's <em>possible.</em></h2></div><div class="contact-copy"><p>I'm open to thoughtful conversations, learning opportunities, collaboration and connections with people building or researching interesting things in technology.</p><a class="email-link" href="mailto:wedammaximus3@gmail.com">wedammaximus3@gmail.com <span>↗</span></a><div class="social-links"><a href="https://github.com/wedammaximus3-ai" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="mailto:wedammaximus3@gmail.com">EMAIL ↗</a></div></div></div></section>
   </main>
 
-  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-symbol">D<span>✳</span></span><span class="brand-name">MAXIMUS <b>WEDAM</b></span></a><span class="footer-phrase">STILL LEARNING. STILL BUILDING. STILL DEFYING.</span><span class="copyright">© <span id="year">2026</span> MAXIMUS WEDAM</span></footer>
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-symbol">D<span>✳</span></span><span class="brand-name">MAXIMUS <b>WEDAM</b></span></a><span class="footer-phrase">LEARNING · RESEARCHING · BUILDING</span><span class="copyright">© <span id="year">2026</span> MAXIMUS WEDAM</span></footer>
   <script src="script.js"></script>
 </body>
 </html>
