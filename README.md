@@ -1,27 +1,30 @@
-# Maximus Wedam — Personal Website
+# Maximus Wedam — The Defyer
 
-A responsive static portfolio built with HTML, CSS and vanilla JavaScript. It is intentionally dependency-light and can be hosted free on GitHub Pages, Cloudflare Pages or Netlify.
+A responsive personal website for Maximus Wedam, built with semantic HTML, CSS and vanilla JavaScript. Designed for desktop, tablet and Android/mobile browsers, and suitable for GitHub Pages.
 
-## Before publishing
+## Files
+- `index.html` — page content, metadata, social preview metadata and Person structured data
+- `styles.css` — responsive visual design and mobile navigation layout
+- `script.js` — accessible mobile navigation and current year
+- `favicon.svg` — custom site icon
+- `robots.txt` — crawler access rules, including OAI-SearchBot
+- `sitemap.xml` — sitemap for the GitHub Pages URL
 
-1. Replace `https://your future domain/` in `index.html`, `robots.txt` and `sitemap.xml` with your real domain. If you do not own a domain yet, use the final GitHub Pages / Cloudflare Pages URL.
-2. Replace `wedammaximus3@gmail.com` in `index.html` with a public contact email, or remove the contact button.
-3. Add verified LinkedIn, GitHub and other profile links when ready. No social links have been invented.
-4. Review every project description and status. Project Signal is labelled `In design`; ManhwaVisionAI is `Experimental`; NexLink is `Concept`.
-5. Add a professional photograph only if you want one. The current hero uses an abstract graphic, not a stock portrait.
+## Publish / update on GitHub Pages
+The site is configured for `https://wedammaximus3-ai.github.io/` and the repository `wedammaximus3-ai.github.io`.
 
-## Run locally
+1. Open the existing GitHub repository `wedammaximus3-ai.github.io`.
+2. Upload/replace the site files in the repository root. Keep the repository name and Pages settings unchanged.
+3. Commit the changes to the `main` branch.
+4. Open **Settings → Pages** and confirm it is deploying from `main` and `/(root)`.
+5. Wait for the deployment to complete, then open `https://wedammaximus3-ai.github.io/` on both a computer and a phone.
 
-Open `index.html` in a browser. For a local server, run `python -m http.server 8000` in this folder and visit `http://localhost:8000`.
+## Before / after publishing
+- The site intentionally uses an abstract graphic rather than a portrait. A real photograph can be added later if Maximus chooses.
+- Project Signal is described as design/specification work; ManhwaVisionAI as an experimental project; NexLink as a concept. Update these labels as the real status changes.
+- Add verified public profiles, articles, publications and achievements as they become available. Do not add invented credentials or claims.
+- The public email is `wedammaximus3@gmail.com`. Change it if a separate professional contact address is preferred.
+- The canonical URL and sitemap currently use the GitHub Pages address. Update both if a custom domain is connected.
 
-## Deploy free with GitHub Pages
-
-1. Create a GitHub repository, for example `maximus-wedam-site`.
-2. Upload all files in this folder to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-5. GitHub will provide a public URL. Update the canonical URL and sitemap to that exact URL, then commit the changes.
-
-## Search visibility
-
-`robots.txt` permits OAI-SearchBot. OpenAI says this crawler is used to surface websites in ChatGPT Search; allowing it makes the site eligible for crawling but does not guarantee indexing, citations or ranking. Keep the site publicly accessible and ensure your hosting/CDN does not block OpenAI's published crawler IP ranges.
+## Local preview
+Open `index.html` directly, or run `python -m http.server 8000` from this folder and visit `http://localhost:8000`.
